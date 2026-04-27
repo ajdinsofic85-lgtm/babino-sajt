@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" preserveAspectRatio="xMidYMid slice" class="scene-illustration">
+  <defs>
+    <linearGradient id="skyP" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c9d8d4"/>
+      <stop offset="100%" stop-color="#e8e0d0"/>
+    </linearGradient>
+    <linearGradient id="forestBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a6b52"/>
+      <stop offset="100%" stop-color="#2f4836"/>
+    </linearGradient>
+    <linearGradient id="forestFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a5a44"/>
+      <stop offset="100%" stop-color="#1f3528"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7a8a5e"/>
+      <stop offset="100%" stop-color="#5a6b48"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#skyP)"/>
+
+  <!-- Mist -->
+  <ellipse cx="300" cy="350" rx="400" ry="50" fill="#fff" opacity="0.4"/>
+  <ellipse cx="200" cy="380" rx="250" ry="30" fill="#fff" opacity="0.3"/>
+
+  <!-- Distant tree line -->
+  <path d="M0,400 L0,420
+    Q20,400 40,420 Q60,395 80,420 Q100,398 120,420 Q140,395 160,420
+    Q180,400 200,420 Q220,395 240,420 Q260,398 280,420 Q300,395 320,420
+    Q340,400 360,420 Q380,395 400,420 Q420,398 440,420 Q460,395 480,420
+    Q500,400 520,420 Q540,395 560,420 Q580,398 600,420 L600,500 L0,500 Z" fill="url(#forestBack)" opacity="0.7"/>
+
+  <!-- Middle ground -->
+  <rect y="450" width="600" height="100" fill="url(#ground)" opacity="0.5"/>
+
+  <!-- Pine trees varied -->
+  <g fill="url(#forestFront)">
+    <!-- tree 1 -->
+    <polygon points="80,520 60,560 100,560"/>
+    <polygon points="80,490 55,540 105,540"/>
+    <polygon points="80,460 50,510 110,510"/>
+    <rect x="76" y="555" width="8" height="20" fill="#4a3a2a"/>
+  </g>
+
+  <g fill="#2f4836">
+    <!-- tree 2 -->
+    <polygon points="180,540 155,590 205,590"/>
+    <polygon points="180,505 148,565 212,565"/>
+    <polygon points="180,470 142,535 218,535"/>
+    <polygon points="180,440 138,495 222,495"/>
+    <rect x="175" y="585" width="10" height="25" fill="#3d2d1d"/>
+  </g>
+
+  <g fill="url(#forestFront)">
+    <!-- tree 3 - tall -->
+    <polygon points="290,540 268,580 312,580"/>
+    <polygon points="290,510 263,560 317,560"/>
+    <polygon points="290,475 258,535 322,535"/>
+    <polygon points="290,440 253,510 327,510"/>
+    <polygon points="290,405 248,475 332,475"/>
+    <rect x="286" y="575" width="8" height="22" fill="#4a3a2a"/>
+  </g>
+
+  <g fill="#3a5a44">
+    <!-- tree 4 -->
+    <polygon points="400,530 378,575 422,575"/>
+    <polygon points="400,498 373,548 427,548"/>
+    <polygon points="400,465 368,520 432,520"/>
+    <rect x="396" y="570" width="8" height="22" fill="#3d2d1d"/>
+  </g>
+
+  <g fill="url(#forestFront)">
+    <!-- tree 5 -->
+    <polygon points="500,545 478,585 522,585"/>
+    <polygon points="500,515 473,560 527,560"/>
+    <polygon points="500,485 468,535 532,535"/>
+    <polygon points="500,455 463,510 537,510"/>
+    <rect x="496" y="580" width="8" height="20" fill="#4a3a2a"/>
+  </g>
+
+  <!-- Path winding -->
+  <path d="M250,700 Q280,640 300,600 Q320,560 290,520 Q260,480 280,440" stroke="#c9b88a" stroke-width="14" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M250,700 Q280,640 300,600 Q320,560 290,520 Q260,480 280,440" stroke="#d6c89a" stroke-width="10" fill="none" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- Foreground grass -->
+  <path d="M0,620 Q150,600 300,615 T600,610 L600,750 L0,750 Z" fill="url(#ground)"/>
+
+  <!-- Wildflowers -->
+  <g>
+    <circle cx="60" cy="680" r="3" fill="#d4915a"/>
+    <circle cx="65" cy="675" r="2" fill="#e8b87a"/>
+    <circle cx="120" cy="700" r="3" fill="#a8b5d4"/>
+    <circle cx="180" cy="690" r="3" fill="#d4915a"/>
+    <circle cx="380" cy="700" r="3" fill="#e8b87a"/>
+    <circle cx="450" cy="690" r="3" fill="#a8b5d4"/>
+    <circle cx="540" cy="710" r="3" fill="#d4915a"/>
+  </g>
+
+  <!-- Grass strokes -->
+  <g stroke="#3a4828" stroke-width="0.8" fill="none" opacity="0.5">
+    <path d="M30,700 L32,690 M40,705 L42,695 M55,710 L57,700"/>
+    <path d="M150,700 L152,690 M170,710 L172,700 M190,720 L192,710"/>
+    <path d="M280,710 L282,700 M310,720 L312,710 M340,715 L342,705"/>
+    <path d="M420,715 L422,705 M440,720 L442,710 M470,725 L472,715"/>
+    <path d="M520,720 L522,710 M550,730 L552,720 M580,725 L582,715"/>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" preserveAspectRatio="xMidYMid slice" class="scene-illustration">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8d5b5"/>
+      <stop offset="50%" stop-color="#f0d4a8"/>
+      <stop offset="100%" stop-color="#f5c98d"/>
+    </linearGradient>
+    <linearGradient id="mountainBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a7665"/>
+      <stop offset="100%" stop-color="#3d5247"/>
+    </linearGradient>
+    <linearGradient id="mountainMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d5247"/>
+      <stop offset="100%" stop-color="#2c3e35"/>
+    </linearGradient>
+    <linearGradient id="mountainFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e35"/>
+      <stop offset="100%" stop-color="#1f2d24"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7a9b6e"/>
+      <stop offset="100%" stop-color="#5d7d5a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5e0" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#f5d088" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f5d088" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="600" height="750" fill="url(#sky)"/>
+
+  <!-- Sun glow -->
+  <circle cx="450" cy="200" r="180" fill="url(#sun)"/>
+  <circle cx="450" cy="200" r="55" fill="#fff5e0" opacity="0.8"/>
+
+  <!-- Distant mountains -->
+  <path d="M0,420 L80,340 L160,380 L240,310 L340,360 L440,290 L540,340 L600,310 L600,500 L0,500 Z" fill="url(#mountainBack)" opacity="0.6"/>
+
+  <!-- Middle mountains -->
+  <path d="M0,470 L60,400 L140,430 L220,380 L320,420 L420,360 L520,400 L600,380 L600,550 L0,550 Z" fill="url(#mountainMid)" opacity="0.85"/>
+
+  <!-- Front mountains -->
+  <path d="M0,520 L40,470 L120,495 L210,450 L300,490 L400,460 L500,500 L600,475 L600,620 L0,620 Z" fill="url(#mountainFront)"/>
+
+  <!-- Tree line on front mountain -->
+  <g opacity="0.7" fill="#1f2d24">
+    <polygon points="80,520 85,505 90,520"/>
+    <polygon points="100,515 105,500 110,515"/>
+    <polygon points="125,510 130,495 135,510"/>
+    <polygon points="155,510 160,495 165,510"/>
+    <polygon points="190,500 195,485 200,500"/>
+    <polygon points="225,495 230,478 235,495"/>
+    <polygon points="265,500 270,485 275,500"/>
+    <polygon points="310,498 315,483 320,498"/>
+    <polygon points="355,495 360,478 365,495"/>
+    <polygon points="400,488 405,473 410,488"/>
+    <polygon points="445,490 450,475 455,490"/>
+    <polygon points="490,495 495,480 500,495"/>
+    <polygon points="535,498 540,483 545,498"/>
+  </g>
+
+  <!-- Meadow / foreground -->
+  <path d="M0,620 Q150,590 300,610 T600,605 L600,750 L0,750 Z" fill="url(#meadow)"/>
+
+  <!-- Stećak (tombstone) silhouette -->
+  <g transform="translate(220, 580)">
+    <rect x="0" y="0" width="60" height="80" fill="#48564d" rx="2"/>
+    <rect x="-4" y="-8" width="68" height="12" fill="#3d4842" rx="2"/>
+    <rect x="0" y="0" width="60" height="80" fill="none" stroke="#2c3e35" stroke-width="0.5"/>
+    <line x1="10" y1="20" x2="50" y2="20" stroke="#2c3e35" stroke-width="0.3" opacity="0.6"/>
+    <line x1="10" y1="30" x2="50" y2="30" stroke="#2c3e35" stroke-width="0.3" opacity="0.6"/>
+    <line x1="10" y1="40" x2="50" y2="40" stroke="#2c3e35" stroke-width="0.3" opacity="0.6"/>
+  </g>
+
+  <!-- Traditional house silhouette -->
+  <g transform="translate(380, 555)">
+    <rect x="0" y="20" width="90" height="55" fill="#e8d5b5"/>
+    <polygon points="-10,20 45,-15 100,20" fill="#a64936"/>
+    <polygon points="-10,20 45,-15 100,20" fill="none" stroke="#7a3527" stroke-width="0.5"/>
+    <rect x="20" y="35" width="14" height="18" fill="#3d4842"/>
+    <rect x="55" y="35" width="14" height="18" fill="#3d4842"/>
+    <rect x="38" y="55" width="14" height="20" fill="#5a4a3a"/>
+  </g>
+
+  <!-- Foreground grass texture -->
+  <g opacity="0.4" fill="#3d5247">
+    <path d="M0,680 Q5,670 10,680 Q15,665 20,680 Q25,670 30,680" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M40,690 Q45,680 50,690 Q55,675 60,690" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M100,700 Q105,688 110,700 Q115,685 120,700 Q125,690 130,700" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M180,710 Q185,698 190,710 Q195,695 200,710" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M280,705 Q285,693 290,705 Q295,690 300,705" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M380,710 Q385,698 390,710 Q395,695 400,710" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M480,705 Q485,693 490,705 Q495,690 500,705" stroke="#3d5247" stroke-width="1" fill="none"/>
+    <path d="M540,695 Q545,683 550,695 Q555,680 560,695" stroke="#3d5247" stroke-width="1" fill="none"/>
+  </g>
+
+  <!-- Birds -->
+  <g fill="none" stroke="#2c3e35" stroke-width="1.2" stroke-linecap="round" opacity="0.7">
+    <path d="M150,180 Q155,175 160,180 Q165,175 170,180"/>
+    <path d="M200,160 Q205,155 210,160 Q215,155 220,160"/>
+    <path d="M120,210 Q125,205 130,210 Q135,205 140,210"/>
+  </g>
+</svg>

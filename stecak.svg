@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" class="scene-illustration">
+  <defs>
+    <linearGradient id="bgS" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d4842"/>
+      <stop offset="100%" stop-color="#1f2d24"/>
+    </linearGradient>
+    <linearGradient id="stoneG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9aa39d"/>
+      <stop offset="50%" stop-color="#7a857e"/>
+      <stop offset="100%" stop-color="#5a655e"/>
+    </linearGradient>
+    <linearGradient id="topG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6a756e"/>
+      <stop offset="100%" stop-color="#4a554e"/>
+    </linearGradient>
+    <radialGradient id="lightS" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#d4af7a" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#d4af7a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bgS)"/>
+  <rect width="600" height="600" fill="url(#lightS)"/>
+
+  <!-- Ground -->
+  <ellipse cx="300" cy="520" rx="280" ry="40" fill="#1a2820" opacity="0.6"/>
+
+  <!-- Grass -->
+  <g stroke="#3a4828" stroke-width="1" fill="none" opacity="0.6">
+    <path d="M50,510 L52,500 M70,515 L72,505 M90,510 L92,498"/>
+    <path d="M110,505 L112,493 M130,510 L132,498 M150,512 L152,500"/>
+    <path d="M450,510 L452,498 M470,512 L472,500 M490,510 L492,498"/>
+    <path d="M510,505 L512,493 M530,510 L532,498 M550,505 L552,495"/>
+  </g>
+
+  <!-- Stećak shadow -->
+  <ellipse cx="300" cy="510" rx="140" ry="15" fill="#000" opacity="0.4"/>
+
+  <!-- Stećak base -->
+  <rect x="180" y="350" width="240" height="160" fill="url(#stoneG)" rx="3"/>
+
+  <!-- Stećak top piece -->
+  <rect x="170" y="335" width="260" height="22" fill="url(#topG)" rx="3"/>
+
+  <!-- Stone texture lines -->
+  <g stroke="#3d4842" stroke-width="0.5" opacity="0.4">
+    <line x1="200" y1="380" x2="400" y2="380"/>
+    <line x1="195" y1="410" x2="405" y2="410"/>
+    <line x1="200" y1="440" x2="400" y2="440"/>
+    <line x1="195" y1="470" x2="405" y2="470"/>
+  </g>
+
+  <!-- Inscription marks (decorative) -->
+  <g fill="#3d4842" opacity="0.7">
+    <rect x="210" y="375" width="40" height="3"/>
+    <rect x="260" y="375" width="25" height="3"/>
+    <rect x="295" y="375" width="35" height="3"/>
+    <rect x="340" y="375" width="20" height="3"/>
+    <rect x="370" y="375" width="22" height="3"/>
+
+    <rect x="210" y="395" width="30" height="3"/>
+    <rect x="250" y="395" width="40" height="3"/>
+    <rect x="300" y="395" width="22" height="3"/>
+    <rect x="332" y="395" width="38" height="3"/>
+    <rect x="378" y="395" width="14" height="3"/>
+
+    <rect x="210" y="415" width="42" height="3"/>
+    <rect x="262" y="415" width="20" height="3"/>
+    <rect x="292" y="415" width="32" height="3"/>
+    <rect x="334" y="415" width="28" height="3"/>
+    <rect x="372" y="415" width="20" height="3"/>
+  </g>
+
+  <!-- Decorative cross/symbol -->
+  <g transform="translate(300, 460)" stroke="#3d4842" stroke-width="2.5" fill="none" opacity="0.8">
+    <line x1="0" y1="-20" x2="0" y2="20"/>
+    <line x1="-15" y1="0" x2="15" y2="0"/>
+    <circle cx="0" cy="0" r="22" stroke-width="1.5"/>
+  </g>
+
+  <!-- Highlights on stone -->
+  <rect x="180" y="350" width="6" height="160" fill="#bcc7c1" opacity="0.4"/>
+  <rect x="170" y="335" width="6" height="22" fill="#8a958e" opacity="0.5"/>
+
+  <!-- Wear/weathering -->
+  <g fill="#3d4842" opacity="0.2">
+    <circle cx="220" cy="430" r="4"/>
+    <circle cx="380" cy="385" r="3"/>
+    <circle cx="350" cy="490" r="5"/>
+    <circle cx="220" cy="500" r="3"/>
+  </g>
+
+  <!-- Moss accents -->
+  <g fill="#5a7d4a" opacity="0.6">
+    <ellipse cx="190" cy="500" rx="8" ry="3"/>
+    <ellipse cx="410" cy="495" rx="10" ry="3"/>
+    <ellipse cx="180" cy="345" rx="6" ry="2"/>
+  </g>
+</svg>
